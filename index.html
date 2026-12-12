@@ -1,481 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="manifest" href="manifest.json" />
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
-    <meta name="theme-color" content="#6A11CB" />
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Soulvest.ai | Healing, Career, Wellness, Community</title>
-  <meta name="description" content="Soulvest.ai blends healing music, career clarity, and emotional wellness. Join our soulful community for transformation, support, and growth." />
-  <meta name="keywords" content="Soulvest, healing, music, wellness, career, emotional health, rituals, journaling, community, AI, mindfulness" />
-  <meta name="author" content="Renganathan Mahalingam" />
-  <link rel="stylesheet" href="style.css" />
-  <link rel="canonical" href="https://soulvest.ai/" />
-  <meta property="og:title" content="Soulvest.ai | Healing, Career, Wellness, Community" />
-  <meta property="og:description" content="Soulvest.ai blends healing music, career clarity, and emotional wellness. Join our soulful community for transformation, support, and growth." />
-  <meta property="og:url" content="https://soulvest.ai/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://soulvest.ai/assets/hero-bg.jpg" />
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "WebSite",
-          "name": "Soulvest.ai",
-          "url": "https://soulvest.ai/",
-          "description": "Soulvest.ai blends healing music, career clarity, and emotional wellness. Join our soulful community for transformation, support, and growth."
-        },
-        {
-          "@type": "Organization",
-          "name": "Soulvest.ai",
-          "url": "https://soulvest.ai/",
-          "email": "mailto:soulvest1111@gmail.com",
-          "founder": {
-            "@type": "Person",
-            "name": "Renganathan Mahalingam"
-          },
-          "contactPoint": {
-            "@type": "ContactPoint",
-            "contactType": "customer support",
-            "email": "soulvest1111@gmail.com",
-            "availableLanguage": "English"
-          }
-        }
-      ]
-    }
-  </script>
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is Soulvest.ai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Soulvest.ai is a wellness-focused platform connecting people to healing music, career clarity tools, and emotional wellness experiences."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How can I contact Soulvest.ai?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can contact Soulvest.ai at soulvest1111@gmail.com through the contact details published on the website."
-          }
-        }
-      ]
-    }
-  </script>
-
-  <!-- Google Analytics -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soulvest — Thoughtful tools. Meaningful moments.</title>
+  <meta name="description" content="Discover Soulvest Card: free, personal greeting cards for birthdays, anniversaries and Indian festivals in six languages. Thoughtful digital tools by Soulvest.">
+  <meta name="author" content="Renganathan Mahalingam">
+  <meta name="theme-color" content="#39253e">
+  <link rel="canonical" href="https://soulvest.ai/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="hub.css">
+  <meta property="og:title" content="Soulvest — Thoughtful tools. Meaningful moments.">
+  <meta property="og:description" content="Make a little room for connection. Discover free, personal greeting cards in six languages with Soulvest Card.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://soulvest.ai/">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Soulvest","url":"https://soulvest.ai/","description":"Thoughtful digital tools for meaningful moments."},{"@type":"Organization","name":"Soulvest","url":"https://soulvest.ai/","email":"soulvest1111@gmail.com","founder":{"@type":"Person","name":"Renganathan Mahalingam"}}]}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-75ZF3726F6"></script>
-  <script>
-    // Smooth scroll animation for modules and testimonials
-    function animateOnScroll(selector) {
-      const elements = document.querySelectorAll(selector);
-      const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.style.transform = 'translateY(0) scale(1.03)';
-            entry.target.style.opacity = '1';
-            entry.target.style.transition = 'transform 0.6s, opacity 0.6s';
-          } else {
-            entry.target.style.transform = 'translateY(40px) scale(0.98)';
-            entry.target.style.opacity = '0.6';
-          }
-        });
-      }, { threshold: 0.2 });
-      elements.forEach(el => {
-        el.style.transform = 'translateY(40px) scale(0.98)';
-        el.style.opacity = '0.6';
-        observer.observe(el);
-      });
-    }
-    animateOnScroll('.module');
-    animateOnScroll('#testimonials > div > div');
-
-    // Accessibility: keyboard navigation for modules
-    document.querySelectorAll('.module').forEach(function(mod){
-      mod.addEventListener('keydown',function(e){
-        if(e.key==='Enter'||e.key===' '){mod.querySelector('a.cta-button').click();}
-      });
-    });
-
-    // Mobile menu: hamburger toggle
-    if(window.innerWidth<768){
-      const nav=document.querySelector('header nav');
-      if(nav){
-        nav.style.flexDirection='column';
-        nav.style.gap='8px';
-      }
-    }
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-75ZF3726F6');
-  </script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-75ZF3726F6');</script>
 </head>
-  <body>
-    <script>
-      if ('serviceWorker' in navigator) {
-        window.addEventListener('load', function() {
-          navigator.serviceWorker.register('service-worker.js').then(function(registration) {
-            console.log('ServiceWorker registration successful with scope: ', registration.scope);
-          }, function(err) {
-            console.log('ServiceWorker registration failed: ', err);
-          });
-        });
-      }
-    </script>
-    <!-- Personalization Quiz Modal (Enhanced) -->
-    <div id="quiz-modal" style="display:none;position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.4);z-index:10000;align-items:center;justify-content:center;">
-      <div style="background:#fff;border-radius:16px;box-shadow:0 4px 24px rgba(106,17,203,0.12);padding:32px 24px;max-width:400px;margin:auto;text-align:center;">
-        <h2 style="color:#6A11CB;font-family:'EB Garamond',serif;">Welcome! What brings you here today?</h2>
-        <form id="personalization-form">
-          <label style="display:block;margin:16px 0;font-size:1.1em;">
-            <input type="radio" name="purpose" value="music" style="margin-right:8px;"> Healing (Soulvest Music)
-          </label>
-          <label style="display:block;margin:16px 0;font-size:1.1em;">
-            <input type="radio" name="purpose" value="career" style="margin-right:8px;"> Career (SoulSkill)
-          </label>
-          <label style="display:block;margin:16px 0;font-size:1.1em;">
-            <input type="radio" name="purpose" value="wellness" style="margin-right:8px;"> Wellness (SoulWell)
-          </label>
-          <button type="submit" class="cta-button" style="margin-top:18px;background:#6A11CB;color:#fff;width:100%;">Continue</button>
-        </form>
-        <button style="margin-top:16px;background:none;border:none;color:#2575fc;cursor:pointer;" onclick="closeQuiz()">Skip</button>
+<body>
+  <a class="skip-link" href="#products">Skip to products</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="index.html" aria-label="Soulvest home">soulvest<span>✦</span></a>
+    <nav aria-label="Main navigation"><a href="#products">Our products</a><a href="#story">Our story</a><a href="contact.html">Contact</a></nav>
+    <a class="button button-small" href="https://card.soulvest.ai/">Create a free card <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow"><span class="seed" aria-hidden="true"></span> A LITTLE TECHNOLOGY. A LOT OF HEART.</p>
+        <h1 id="hero-title">Thoughtful tools.<br>Meaningful <em>moments.</em></h1>
+        <p class="hero-description">For the people you love and the moments that matter. Explore simple digital experiences made with a little more soul.</p>
+        <div class="actions"><a class="button" href="https://card.soulvest.ai/">Make someone’s day <span aria-hidden="true">↗</span></a><a class="text-link" href="#products">Explore Soulvest <span aria-hidden="true">↓</span></a></div>
+        <p class="hero-note">Start with Soulvest Card. Free to create. Made to share.</p>
       </div>
-    </div>
-    <!-- Background Music -->
-    <audio id="bgMusic" loop>
-      <source src="assets/soulvest_theme.mp3" type="audio/mpeg">
-      Your browser does not support the audio element.
-    </audio>
-    <header>
-      <nav>
-        <a href="#hero" class="cta-button" style="background:#6A11CB;color:#fff;">Home</a>
-        <a href="#products" class="cta-button" style="background:#6A11CB;color:#fff;">Products</a>
-        <a href="commune-overview.html" class="cta-button" style="background:#6A11CB;color:#fff;">Overview</a>
-        <a href="about.html" class="cta-button" style="background:#6A11CB;color:#fff;">About</a>
-        <a href="founder-updates.html" class="cta-button" style="background:#6A11CB;color:#fff;">Updates</a>
-        <a href="#community" class="cta-button" style="background:#6A11CB;color:#fff;">Community</a>
-        <a href="contact.html" class="cta-button" style="background:#6A11CB;color:#fff;">Contact</a>
-        <a href="privacy.html" class="cta-button" style="background:#6A11CB;color:#fff;">Privacy</a>
-      </nav>
-      <script>
-        // Dropdown nav
-        document.querySelectorAll('.dropdown').forEach(function(drop){
-          drop.addEventListener('mouseenter',function(){drop.querySelector('.dropdown-content').style.display='block';});
-          drop.addEventListener('mouseleave',function(){drop.querySelector('.dropdown-content').style.display='none';});
-        });
-      </script>
-    </header>
-
-  <section id="hero">
-    <div class="welcome-banner" style="background: url('assets/hero-bg.jpg') center/cover; color: #fff; border-radius: 18px; padding: 56px 28px; max-width: 760px; margin: 0 auto 36px auto; box-shadow: 0 4px 24px rgba(106,17,203,0.12);">
-      <h1 style="font-family:'EB Garamond',serif;font-size:2.7em;margin-bottom:0.3em;">Welcome to Soulvest</h1>
-      <div style="font-size:1.2em;color:#fff;margin-bottom:0.7em;font-weight:bold;">Invest in your inner wealth</div>
-      <p style="font-size:1.18em;margin-bottom:1em;max-width:600px;margin-left:auto;margin-right:auto;">Soulvest.ai is a public-facing wellness platform. Today, visitors can access live experiences for healing music, career clarity, and emotional wellness. Additional resident-facing tools and community programs are being expanded in pilot phases.</p>
-      <div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:16px;justify-content:center;">
-        <a href="https://soulvest-music.streamlit.app" class="cta-button" style="background:#fff;color:#2575fc;font-size:1.1em;">Explore Soulvest Music</a>
-        <a href="https://soulvest-skill.streamlit.app" class="cta-button" style="background:#fff;color:#2575fc;font-size:1.1em;">Discover SoulSkill</a>
-        <a href="https://soulvest-well.streamlit.app" class="cta-button" style="background:#fff;color:#2575fc;font-size:1.1em;">Nourish with SoulWell</a>
+      <div class="hero-art" aria-label="Illustrative greeting-card designs">
+        <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div><span class="art-star" aria-hidden="true">✧</span>
+        <div class="mini-card"><span aria-hidden="true">✦</span><p>A little wish.<br>A lot of love.</p><small>FOR SOMEONE SPECIAL</small></div>
+        <div class="sample-card"><div class="sample-border"><span class="sample-petals" aria-hidden="true">✺</span><small>A NEW BEGINNING</small><h2>Happy<br><em>Pongal</em></h2><div class="card-rule" aria-hidden="true"></div><p>May your days be filled<br>with warmth, joy and<br>beautiful new beginnings.</p><span class="sample-signature">With love, always.</span><small class="sample-credit">SOULVEST CARD</small></div></div>
+        <div class="art-note"><span aria-hidden="true">↖</span> A wish that feels like you.</div>
+        <p class="illustration-label">Illustrative designs · Personalise yours in Soulvest Card</p>
       </div>
-      <div style="margin-top:20px;font-size:0.98em;background:rgba(255,255,255,0.16);border:1px solid rgba(255,255,255,0.28);border-radius:14px;padding:14px 16px;max-width:640px;margin-left:auto;margin-right:auto;">
-        <strong>Live now:</strong> Soulvest Music, SoulSkill, SoulWell, public contact and policy pages.<br>
-        <strong>Pilot and phased rollout:</strong> Soulvest Commune for apartment communities, roadmap milestones, marketplace integrations, and selected companion tools.
-      </div>
-    </div>
-      <div class="welcome-message">
-        <p id="rotating-message" style="font-size:1.1em;font-style:italic;color:#2575fc;margin-top:24px;">“Healing is not a destination, it’s a daily ritual.”</p>
-      </div>
-      <div class="hero-stats" style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px;margin-top:32px;">
-        <div style="background:#fff8f0;border-radius:12px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:18px 24px;min-width:180px;">
-          <div style="font-size:1.3em;color:#6A11CB;font-weight:bold;">12,000+</div>
-          <div style="color:#2575fc;">Hours of healing music streamed</div>
-        </div>
-        <div style="background:#fff8f0;border-radius:12px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:18px 24px;min-width:180px;">
-          <div style="font-size:1.3em;color:#6A11CB;font-weight:bold;">500+</div>
-          <div style="color:#2575fc;">Careers transformed</div>
-        </div>
-        <div style="background:#fff8f0;border-radius:12px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:18px 24px;min-width:180px;">
-          <div style="font-size:1.3em;color:#6A11CB;font-weight:bold;">2,000+</div>
-          <div style="color:#2575fc;">Wellness journals started</div>
-        </div>
-        <div style="background:#fff8f0;border-radius:12px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:18px 24px;min-width:180px;">
-          <div style="font-size:1.3em;color:#6A11CB;font-weight:bold;">1,200+</div>
-          <div style="color:#2575fc;">Core product sessions completed</div>
-        </div>
-        <div style="background:#fff8f0;border-radius:12px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:18px 24px;min-width:180px;">
-          <div style="font-size:1.3em;color:#6A11CB;font-weight:bold;">Pilot</div>
-          <div style="color:#2575fc;">Companion tools rolling out in phases</div>
-        </div>
-      </div>
-      <div class="hero-micro-message" style="margin-top:28px;font-size:1.1em;color:#2575fc;font-style:italic;">
-        <span>“Soulvest blends technology and soulful practice for your emotional well-being.”</span>
-      </div>
-      <p>🧭 Souls Supported:</p>
-      <img src="https://hitwebcounter.com/counter/counter.php?page=123456&style=0006&nbdigits=5&type=page&initCount=0" alt="Visitor Counter" />
-    </div>
-    <!-- Rotating messages section -->
-    <div class="rotating-section" style="margin:32px 0 0 0;">
-      <p id="rotating-message-2" style="font-size:1.1em;color:#6A5ACD;font-style:italic;"></p>
-    </div>
-  </section>
-
-
-  <section id="about">
-    <h2 style="font-family:'EB Garamond',serif;color:#6A11CB;margin-bottom:24px;">About Soulvest.ai</h2>
-    <p>At Soulvest.ai, we believe the richest wealth is within. Our mission is to harmonize AI innovation with soulful practice, creating tools that uplift emotional wellness, clarity, and creativity.</p>
-  </section>
-
-  <section id="trust" style="padding:40px 20px;text-align:center;background:#ffffff;">
-    <h2 style="font-family:'EB Garamond',serif;color:#6A11CB;margin-bottom:24px;">Built for Trust</h2>
-    <p style="max-width:760px;margin:0 auto 24px auto;font-size:1.08em;">Soulvest.ai maintains a public landing page, published contact details, privacy documentation, and active product links for live experiences. Soulvest Commune is currently documented as an AI-powered resident platform in pilot, alongside roadmap and updates pages.</p>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:20px;max-width:980px;margin:0 auto;">
-      <div style="background:#fff8f0;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:20px;max-width:280px;flex:1 1 240px;">
-        <h3 style="color:#2575fc;margin-top:0;">Founder</h3>
-        <p style="margin-bottom:0;">Renganathan Mahalingam</p>
-      </div>
-      <div style="background:#fff8f0;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:20px;max-width:280px;flex:1 1 240px;">
-        <h3 style="color:#2575fc;margin-top:0;">Contact</h3>
-        <p style="margin-bottom:0;"><a href="mailto:soulvest1111@gmail.com" style="color:#6A11CB;text-decoration:none;">soulvest1111@gmail.com</a></p>
-      </div>
-      <div style="background:#fff8f0;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:20px;max-width:280px;flex:1 1 240px;">
-        <h3 style="color:#2575fc;margin-top:0;">Policies</h3>
-        <p style="margin-bottom:0;"><a href="privacy.html" style="color:#6A11CB;text-decoration:none;">Privacy Policy</a> and public contact page available</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="status" style="padding:40px 20px;text-align:center;background:#f9f6ff;">
-    <h2 style="font-family:'EB Garamond',serif;color:#6A11CB;margin-bottom:24px;">What Is Live and What Is in Pilot</h2>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:24px;max-width:980px;margin:0 auto;align-items:stretch;">
-      <div style="background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:24px 20px;max-width:420px;flex:1 1 320px;text-align:left;">
-        <h3 style="color:#2575fc;margin-top:0;">Live Now</h3>
-        <p>Soulvest Music, SoulSkill, and SoulWell are publicly accessible today through their linked experiences. The main site also publishes founder identity, contact information, and privacy documentation.</p>
-      </div>
-      <div style="background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:24px 20px;max-width:420px;flex:1 1 320px;text-align:left;">
-        <h3 style="color:#2575fc;margin-top:0;">In Pilot</h3>
-        <p>Soulvest Commune, marketplace integrations, roadmap milestones, and selected companion products are being rolled out in phases. These areas are described publicly, but availability may be limited while pilots mature.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="story" style="padding:40px 20px;text-align:center;background:#f9f6ff;">
-    <h2 style="font-family:'EB Garamond',serif;color:#6A11CB;margin-bottom:24px;">Our Story</h2>
-    <p style="max-width:700px;margin:0 auto 24px auto;font-size:1.1em;">Soulvest was born from the belief that emotional intelligence, Ikigai, and the Law of Attraction can be amplified through soulful technology. Our mission is to harmonize AI innovation with mindful practice, helping seekers invest in their inner wealth.</p>
-  </section>
-
-  <section id="resources" style="padding:40px 20px;text-align:center;background:#fff8f0;">
-    <h2 style="font-family:'EB Garamond',serif;color:#6A11CB;margin-bottom:24px;">Overview & Resources</h2>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:32px;">
-      <div style="background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:24px 18px;max-width:320px;flex:1 1 280px;">
-        <h3 style="color:#2575fc;">Soulvest Commune Overview</h3>
-        <p>An overview of Soulvest Commune, the AI-powered resident platform for apartment communities, and its phased rollout focus.</p>
-        <a href="commune-overview.html" style="color:#6A11CB;text-decoration:underline;">Read Overview</a>
-      </div>
-      <div style="background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:24px 18px;max-width:320px;flex:1 1 280px;">
-        <h3 style="color:#2575fc;">Resident Benefits</h3>
-        <p>A clear summary of what residents and early participants can expect from the Soulvest ecosystem.</p>
-        <a href="resident-benefits.html" style="color:#6A11CB;text-decoration:underline;">View Benefits</a>
-      </div>
-      <div style="background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:24px 18px;max-width:320px;flex:1 1 280px;">
-        <h3 style="color:#2575fc;">Roadmap</h3>
-        <p>A milestone-based roadmap showing what is live now, what is in pilot, and what comes next.</p>
-        <a href="roadmap.html" style="color:#6A11CB;text-decoration:underline;">See Roadmap</a>
-      </div>
-      <div style="background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:24px 18px;max-width:320px;flex:1 1 280px;">
-        <h3 style="color:#2575fc;">Founder Updates</h3>
-        <p>A lightweight log of public-facing progress updates, trust milestones, and rollout notes.</p>
-        <a href="founder-updates.html" style="color:#6A11CB;text-decoration:underline;">Read Updates</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="dashboard" style="padding:40px 20px;text-align:center;background:#fff8f0;">
-    <h2>User Dashboard</h2>
-    <p style="max-width:600px;margin:0 auto 24px auto;font-size:1.1em;">Welcome back! Here you can track your progress, revisit your favorite rituals, and see your journey stats. (Demo only)</p>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:32px;">
-      <div style="background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:24px 18px;max-width:320px;flex:1 1 280px;">
-        <h3 style="color:#2575fc;">Music Hours</h3>
-        <p>42 hours listened</p>
-      </div>
-      <div style="background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:24px 18px;max-width:320px;flex:1 1 280px;">
-        <h3 style="color:#2575fc;">Career Milestones</h3>
-        <p>3 resumes built</p>
-      </div>
-      <div style="background:#fff;border-radius:16px;box-shadow:0 2px 8px rgba(106,17,203,0.08);padding:24px 18px;max-width:320px;flex:1 1 280px;">
-        <h3 style="color:#2575fc;">Wellness Journals</h3>
-        <p>7 entries</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="community" style="padding:40px 20px;text-align:center;background:#f9f6ff;">
-    <h2 style="font-family:'EB Garamond',serif;color:#6A11CB;margin-bottom:24px;">Join Our Community</h2>
-    <p style="max-width:600px;margin:0 auto 24px auto;font-size:1.1em;">Connect with fellow seekers, share your journey, and get support from our soulful community. Join our WhatsApp group or follow us on LinkedIn for updates, events, and inspiration.</p>
-    <div style="margin:24px 0;">
-      <a href="https://chat.whatsapp.com/invite/your-group-link" target="_blank" class="cta-button" style="background:#2575fc;color:#fff;margin:8px;">Join WhatsApp Group</a>
-      <a href="https://www.linkedin.com/company/soulvest-ai" target="_blank" class="cta-button" style="background:#6A11CB;color:#fff;margin:8px;">Follow on LinkedIn</a>
-    </div>
-  </section>
-
-  </section>
-
-  <section id="products" style="padding:40px 20px;text-align:center;background:#fff8f0;">
-    <h2 style="font-family:'EB Garamond',serif;color:#6A11CB;margin-bottom:24px;">Our Products</h2>
-    <p style="max-width:760px;margin:0 auto 24px auto;font-size:1.05em;">Soulvest Music, SoulSkill, and SoulWell are the current live modules. Companion experiences listed below are publicly visible but remain in pilot or early access unless otherwise stated.</p>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:32px;">
-      <div class="module" style="transition:box-shadow 0.3s,transform 0.2s;">
-      <div style="font-size:2.2em;margin-bottom:8px;">🎶</div>
-      <h3 style="font-family:'EB Garamond',serif;color:#6A11CB;">Soulvest Music</h3>
-      <p>Healing through sound — curated stress relief music and mindful playlists to restore balance.</p>
-      <div class="module-metrics" style="margin:12px 0;color:#2575fc;font-size:1em;">12,000+ hours streamed</div>
-      <a href="https://soulvest-music.streamlit.app" class="cta-button" style="background:#6A11CB;color:#fff;">Explore Soulvest Music</a>
-    </div>
-    <div class="module" style="transition:box-shadow 0.3s,transform 0.2s;">
-      <div style="font-size:2.2em;margin-bottom:8px;">✨</div>
-      <h3 style="font-family:'EB Garamond',serif;color:#6A11CB;">SoulSkill</h3>
-      <p>Clarity for your career — AI‑powered career clarity tools and emotional intelligence practices to help you grow.</p>
-      <div class="module-metrics" style="margin:12px 0;color:#2575fc;font-size:1em;">500+ careers transformed</div>
-      <a href="https://soulvest-skill.streamlit.app" class="cta-button" style="background:#6A11CB;color:#fff;">Discover SoulSkill</a>
-    </div>
-    <div class="module" style="transition:box-shadow 0.3s,transform 0.2s;">
-      <div style="font-size:2.2em;margin-bottom:8px;">🌸</div>
-      <h3 style="font-family:'EB Garamond',serif;color:#6A11CB;">SoulWell</h3>
-      <p>Nourishment for your spirit — personalized affirmations generator and privacy‑first mindfulness apps for daily practice.</p>
-      <div class="module-metrics" style="margin:12px 0;color:#2575fc;font-size:1em;">2,000+ journals started</div>
-      <a href="https://soulvest-well.streamlit.app" class="cta-button" style="background:#6A11CB;color:#fff;">Nourish with SoulWell</a>
-    </div>
-    <div class="module" style="transition:box-shadow 0.3s,transform 0.2s;">
-      <div style="font-size:2.2em;margin-bottom:8px;">💳</div>
-      <h3 style="font-family:'EB Garamond',serif;color:#6A11CB;">Soulvest Card</h3>
-      <p>Your digital affirmation card companion. This experience is visible publicly but remains part of the pilot companion-tool rollout.</p>
-      <div class="module-metrics" style="margin:12px 0;color:#2575fc;font-size:1em;">Pilot companion tool</div>
-      <a href="http://card.soulvest.ai/" class="cta-button" style="background:#6A11CB;color:#fff;">View Pilot Card</a>
-    </div>
-    <div class="module" style="transition:box-shadow 0.3s,transform 0.2s;">
-      <div style="font-size:2.2em;margin-bottom:8px;">🧙‍♂️</div>
-      <h3 style="font-family:'EB Garamond',serif;color:#6A11CB;">Soulvest LOA Agent</h3>
-      <p>Law of Attraction companion agent for affirmations and guided reflection. This experience is part of the current pilot rollout.</p>
-      <div class="module-metrics" style="margin:12px 0;color:#2575fc;font-size:1em;">Pilot companion tool</div>
-      <a href="https://soulvest-affirmation.streamlit.app/" class="cta-button" style="background:#6A11CB;color:#fff;">Open Pilot LOA Agent</a>
-    </div>
-    <div class="module" style="transition:box-shadow 0.3s,transform 0.2s;">
-      <div style="font-size:2.2em;margin-bottom:8px;">📔</div>
-      <h3 style="font-family:'EB Garamond',serif;color:#6A11CB;">Soulvest Membook</h3>
-      <p>Your personal soulful memory book for reflection and growth tracking. This feature is available as early access while the broader resident model is still in pilot.</p>
-      <div class="module-metrics" style="margin:12px 0;color:#2575fc;font-size:1em;">Early access pilot</div>
-      <a href="https://soulvest-lovebook.streamlit.app/" class="cta-button" style="background:#6A11CB;color:#fff;">Open Early Access Membook</a>
-    </div>
-  </div>
-  </section>
-  <section id="mission" style="padding:40px 20px;text-align:center;background:#fff8f0;">
-      <h2 style="font-family:'EB Garamond',serif;color:#6A11CB;margin-bottom:24px;">Mission & Vision</h2>
-      <p><strong>Mission:</strong> To invest in soulful growth by creating mindfulness tools that empower individuals and communities.</p>
-      <p><strong>Vision:</strong> A world where AI and spirituality converge to nurture emotional intelligence and inner abundance.</p>
     </section>
-
-    <section id="rituals" style="padding:40px 20px;text-align:center;background:#f9f6ff;">
-      <h2 style="font-family:'EB Garamond',serif;color:#6A11CB;margin-bottom:24px;">Daily Rituals</h2>
-      <p>Start your day with Soulvest’s law of attraction affirmations and soulful quotes. Deposit calm, withdraw clarity.</p>
+    <div class="values-strip"><div class="wrap"><span>Made for real connection</span><span aria-hidden="true">✦</span><span>Rooted in your language</span><span aria-hidden="true">✦</span><span>Simple by design</span></div></div>
+    <section id="products" class="products wrap section-space" aria-labelledby="products-title">
+      <div class="section-heading"><div><p class="eyebrow">THE SOULVEST COLLECTION</p><h2 id="products-title">Something small.<br><em>Something meaningful.</em></h2></div><p>One thoughtful experience to start with.<br>More only when they’re ready for you.</p></div>
+      <article class="product-card">
+        <div class="product-visual"><span class="visual-caption">CELEBRATE IN YOUR OWN WORDS</span><div class="letter-preview"><span aria-hidden="true">♡</span><small>TO SOMEONE WONDERFUL</small><h3>Happy Birthday,<br><em>Ananya.</em></h3><p>Here’s to our little adventures,<br>the laughs we never forget,<br>and many more memories together.</p><span class="letter-signature">With love, Meera</span><small>ILLUSTRATIVE SAMPLE</small></div><span class="language-note">Your people. Your language.</span></div>
+        <div class="product-copy"><p class="live-badge"><span aria-hidden="true"></span> AVAILABLE NOW</p><h3>Soulvest Card</h3><p class="product-intro">A card that sounds like you.<br>For the people you love.</p><p>Turn a birthday, anniversary or Indian festival into a personal wish. Add your words, a photo and a thoughtful design—then download your card to share.</p><ul class="feature-list"><li>Completely free, with no signup</li><li>Six languages, including five Indian languages</li><li>Personal messages, photos and festival designs</li></ul><div class="languages" aria-label="Supported languages"><span>English</span><span>Tamil</span><span>Kannada</span><span>Hindi</span><span>Telugu</span><span>Malayalam</span></div><a class="button" href="https://card.soulvest.ai/">Create your free card <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <p class="availability-note">We’re keeping the collection focused. Earlier music, career and wellness experiences are not featured while they’re unavailable.</p>
     </section>
-  </section>
-
-  <section id="cta">
-    <h2>Ready to begin your soulful journey?</h2>
-    <a href="https://soulvest-music.streamlit.app" class="cta-button" style="background:#6A11CB;color:#fff;">🎧 Enter Soulvest Music</a>
-    <a href="https://soulvest-skill.streamlit.app" class="cta-button" style="background:#6A11CB;color:#fff;">🧠 Build with SoulSkill</a>
-    <a href="https://soulvest-well.streamlit.app" class="cta-button" style="background:#6A11CB;color:#fff;">🪷 Reflect with SoulWell</a>
-  </section>
-
-  <section id="newsletter" style="padding:40px 20px;text-align:center;background:#f9f6ff;">
-    <h2 style="font-family:'EB Garamond',serif;color:#6A11CB;margin-bottom:24px;">Get Daily Soulful Rituals in Your Inbox</h2>
-    <form style="max-width:400px;margin:0 auto;">
-      <input type="email" placeholder="Your email (we reply from soulvest1111@gmail.com)" aria-label="Email" style="padding:12px 16px;border-radius:8px;border:1px solid #ccc;width:70%;margin-bottom:12px;">
-      <button type="submit" class="cta-button" style="background:#6A11CB;color:#fff;">Subscribe</button>
-    </form>
-  </section>
-
-  <footer id="footer">
-    <div style="margin-bottom:12px;">
-      <a href="#hero">Home</a> |
-      <a href="about.html">About</a> |
-      <a href="commune-overview.html">Overview</a> |
-      <a href="founder-updates.html">Updates</a> |
-      <a href="#products">Products</a> |
-      <a href="contact.html">Contact</a> |
-      <a href="privacy.html">Privacy</a>
-    </div>
-    <p>© 2026 Soulvest.ai — Emotional wealth, timeless returns.</p>
-    <p>Contact: <a href="mailto:soulvest1111@gmail.com">soulvest1111@gmail.com</a></p>
-    <div class="footer-social">
-      <a href="https://www.linkedin.com/company/soulvest-ai" target="_blank" title="LinkedIn" style="font-size:1.5em;">🔗</a>
-      <a href="https://chat.whatsapp.com/invite/your-group-link" target="_blank" title="WhatsApp" style="font-size:1.5em;">💬</a>
-    </div>
-    <div style="margin-top:16px;font-size:0.9em;color:#888;">
-      <span>Support: <a href="mailto:soulvest1111@gmail.com" style="color:#2575fc;">soulvest1111@gmail.com</a></span><br>
-      <span>Keywords: daily affirmations generator, emotional wellness tools, soulful tech for personal growth.</span>
-    </div>
-  </footer>
-
+    <section class="how-section"><div class="wrap section-space"><div class="section-heading"><div><p class="eyebrow">FROM A THOUGHT TO A LITTLE JOY</p><h2>A little care.<br><em>Three simple steps.</em></h2></div><a class="text-link" href="https://card.soulvest.ai/">Try Soulvest Card <span aria-hidden="true">↗</span></a></div><div class="steps"><article><span class="step-number">01</span><h3>Pick the moment.</h3><p>A festival, a birthday, an anniversary—or simply a reason to say you care.</p></article><article><span class="step-number">02</span><h3>Make it yours.</h3><p>Choose your language and design. Add a name, a photo or a memory only you share.</p></article><article><span class="step-number">03</span><h3>Send a little love.</h3><p>Download your card and share it on WhatsApp or wherever your people are.</p></article></div></div></section>
+    <section id="story" class="story wrap section-space" aria-labelledby="story-title"><div class="story-symbol" aria-hidden="true"><span>✳</span><p>Less noise.<br>More soul.</p></div><div class="story-copy"><p class="eyebrow">THE IDEA BEHIND SOULVEST</p><h2 id="story-title">Technology should bring<br>us <em>a little closer.</em></h2><p>Soulvest began with a belief that meaningful wealth isn’t only what we earn. It’s the care we share, the clarity we find and the connections we nurture.</p><p>Founded by Renganathan Mahalingam, Soulvest is a growing collection of thoughtful digital tools. Today, that starts with helping you say something personal to someone who matters.</p><a class="text-link" href="about.html">More about Soulvest <span aria-hidden="true">↗</span></a></div></section>
+    <section class="faq wrap" aria-labelledby="faq-title"><div><p class="eyebrow">GOOD TO KNOW</p><h2 id="faq-title">A little clarity.</h2></div><div class="faq-list"><details><summary>Is Soulvest Card really free?<span aria-hidden="true">+</span></summary><p>Yes. Soulvest Card is completely free to use, with no signup required.</p></details><details><summary>Which languages can I use?<span aria-hidden="true">+</span></summary><p>English, Tamil, Kannada, Hindi, Telugu and Malayalam. Choose your language in Soulvest Card to change the interface and its ready-made wishes. Your own typed words stay yours.</p></details><details><summary>Where are the other Soulvest apps?<span aria-hidden="true">+</span></summary><p>The earlier Streamlit experiences currently show an inactivity screen. We’re not linking to them as available products. They can return to this collection once they’re reliably usable.</p></details></div></section>
+    <section class="closing wrap"><p class="eyebrow">SOMEONE IS WORTH A LITTLE EXTRA THOUGHT.</p><h2>A message is nice.<br><em>A personal card is something else.</em></h2><a class="button" href="https://card.soulvest.ai/">Create a little happiness <span aria-hidden="true">↗</span></a><p>Free. Personal. In your own language.</p></section>
+  </main>
+  <footer class="wrap"><div class="footer-top"><a class="wordmark" href="index.html" aria-label="Soulvest home">soulvest<span>✦</span></a><p>Thoughtful tools. Meaningful moments.</p><a href="mailto:soulvest1111@gmail.com">Say hello <span aria-hidden="true">↗</span></a></div><div class="footer-bottom"><span>© 2026 Soulvest. Made with intention.</span><nav aria-label="Footer navigation"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="founder-updates.html">Updates</a></nav></div></footer>
   <script>
-    // Personalization Quiz Modal
-    function showQuiz() {
-      if (!localStorage.getItem('soulvest_quiz_pref')) {
-        document.getElementById('quiz-modal').style.display = 'flex';
-      }
+    // Retire the old cache-first worker so returning visitors receive the redesign.
+    if ('serviceWorker' in navigator && location.hostname === 'soulvest.ai') {
+      navigator.serviceWorker.getRegistrations().then(registrations => {
+        registrations.filter(r => r.active && new URL(r.active.scriptURL).pathname === '/service-worker.js').forEach(r => r.update());
+      }).catch(() => {});
     }
-    function closeQuiz() {
-      document.getElementById('quiz-modal').style.display = 'none';
-      localStorage.setItem('soulvest_quiz_pref', 'skipped');
-    }
-    document.getElementById('personalization-form')?.addEventListener('submit', function(e) {
-      e.preventDefault();
-      const purpose = document.querySelector('input[name="purpose"]:checked');
-      if (purpose) {
-        localStorage.setItem('soulvest_quiz_pref', purpose.value);
-        document.getElementById('quiz-modal').style.display = 'none';
-        if (purpose.value === 'music') {
-          window.open('https://soulvest-music.streamlit.app', '_blank');
-        } else if (purpose.value === 'career') {
-          window.open('https://soulvest-skill.streamlit.app', '_blank');
-        } else if (purpose.value === 'wellness') {
-          window.open('https://soulvest-well.streamlit.app', '_blank');
-        }
-      }
-    });
-    window.addEventListener('DOMContentLoaded', showQuiz);
-    // Rotating messages: quotes, trivia, LOA themes
-    const rotatingMessages = [
-      "Healing is not a destination, it’s a daily ritual.",
-      "Your soul knows the way. Trust it.",
-      "Every breath is a chance to begin again.",
-      "You are becoming the sanctuary you seek.",
-      "Let your pain become your purpose.",
-      "Trivia: Soulvest Music streams over 12,000 hours of healing chants.",
-      "Trivia: SoulSkill has helped 500+ careers transform.",
-      "Trivia: SoulWell users started 2,000+ journals.",
-      "LOA: You attract what you believe you deserve.",
-      "LOA: Gratitude is the magnet for miracles.",
-      "LOA: Visualize your best self and act as if.",
-      "LOA: The universe responds to your vibration.",
-      "LOA: Abundance flows to those who expect it.",
-      "LOA: Your thoughts shape your reality."
-    ];
-    let msgIdx = 0;
-    function rotateMessages() {
-      document.getElementById('rotating-message').innerText = rotatingMessages[msgIdx % rotatingMessages.length];
-      document.getElementById('rotating-message-2').innerText = rotatingMessages[(msgIdx+1) % rotatingMessages.length];
-      msgIdx = (msgIdx + 1) % rotatingMessages.length;
-    }
-    rotateMessages();
-    setInterval(rotateMessages, 6000);
   </script>
 </body>
 </html>

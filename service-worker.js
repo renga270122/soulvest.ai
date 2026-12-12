@@ -1,21 +1,13 @@
-// Simple service worker for offline support
-self.addEventListener('install', event => {
-  event.waitUntil(
-    caches.open('soulvest-cache-v1').then(cache => {
-      return cache.addAll([
-        './index.html',
-        './style.css',
-        './assets/soulvest_theme.mp3',
-        // Add other assets as needed
-      ]);
-    })
-  );
-});
-
-self.addEventListener('fetch', event => {
-  event.respondWith(
-    caches.match(event.request).then(response => {
-      return response || fetch(event.request);
-    })
-  );
+// Retire the legacy cache-first shell; preserve home-screen metadata.
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', event => {
+  event.waitUntil((async () => {
+    try {
+      const names = await caches.keys();
+      await Promise.allSettled(names.filter(name => name.startsWith('soulvest-cache-')).map(name => caches.delete(name)));
+      await self.clients.claim();
+    } finally {
+      await self.registration.unregister();
+    }
+  })());
 });

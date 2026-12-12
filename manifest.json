@@ -3,9 +3,9 @@
   "short_name": "Soulvest",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#fff8f0",
-  "theme_color": "#6A11CB",
-  "description": "Soulvest.ai blends healing music, career clarity, and emotional wellness. Join our soulful community for transformation, support, and growth.",
+  "background_color": "#fcf9f3",
+  "theme_color": "#39253e",
+  "description": "Discover thoughtful Soulvest products, starting with free personal greeting cards in six languages.",
   "icons": [
     {
       "src": "assets/icon-192.png",
